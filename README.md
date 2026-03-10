@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm J. Chinna 👋
 
-<!--
-**Chinna63638/Chinna63638** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack .NET Developer | 3 Years Experience
 
-Here are some ideas to get you started:
+## 💻 Tech Stack
+- Frontend: Angular 16+, AngularJS, HTML5, CSS3, TypeScript
+- Backend: .NET Core 6/7/8, ASP.NET Web API, Microservices
+- Database: SQL Server, Entity Framework
+- Cloud: Azure App Service, Azure DevOps, CI/CD
+- Tools: Git, GitHub, Postman, Visual Studio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 Achievements
+- Young Champ Award 2024 — Ehnote Soft Labs
+- Built Smart Access App with Angular 16+, .NET Core & Azure
+
+## 📫 Contact
+- Email: chinna636382@gmail.com
+- LinkedIn: linkedin.com/in/chinna-dotnet-developer
